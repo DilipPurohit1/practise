@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Job Application Form</title>
+  </head>
+  <body>
+    <h1 align="center">Job Application Form</h1>
+    <p align="center">Please fill out the form below to apply for the job.</p>
+    
+    <section align="center" >
+      <h2 align="center">Personal Information</h2>
+    <form action="submit" method="post" >
+      <label>Full Name:</label>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label>Email Address:</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label>D.O.B : </label>
+      <input type="Date" id="dob" name="dob" required><br><br>
+
+      <label>Phone:</label>
+      <input type="tel" id="phone" name="phone" placeholder="+91" required><br><br>
+
+      <label>Password:</label>
+      <input type="password" id="Password" name="Password" required><br><br>
+
+      <label>Portfolio website:</label>
+      <input type="url" id="portfolio website" name="portfolio" placeholder="https://example.com" required><br><br>
+      <label for="resume">Resume:</label>
+      <input type="file" id="resume" name="resume"  required><br><br>
+
+      <label>Gender:</label>
+      <select id="gender" name="gender" required>
+        <option value="">Select</option>  
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select><br><br>
+      <label>Technical Skills:</label>
+    
+      <input type="checkbox" id="html" name="skills" value="HTML">
+      <label>HTML</label>
+
+      <input type="checkbox" id="css" name="skills" value="CSS">
+      <label>CSS</label>
+
+      <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+      <label>JavaScript</label>
+
+      <input type="checkbox" id="C" name="skills" value="C">
+      <label>C / C++</label><br><br>
+
+      <label>Position Applied for: </label>
+      
+      <input type="checkbox" id="frontend" name="position" value="Frontend">
+      <label>Frontend Developer</label>
+      <input type="checkbox" id="backend" name="position" value="Backend">
+      <label>Backend Developer</label><br><br>
+
+      <lable>Prefered Job Location:</lable>
+      <input type="radio" id="location" name="location" required>
+      <label>Goa</label>
+
+      <input type="radio" id="location" name="location" required>
+      <label>Banglore</label>
+
+      <input type="radio" id="location" name="location" required>
+      <label>Pune</label><br><br>
+
+      <label>About Your Self:</label>
+      <textarea id="about" rows="0" cols="20"></textarea><br><br>
+      <input type="reset" value="Reset"><br><br>
+      <input type="submit" value="Submit">
+    </section>
+    </form>
+    <footer align="center">
+ <p>&copy; 2026 Job Application Form. All rights reserved.</p>
+    </footer>
+   
+  </body>
+</html>
